@@ -39,7 +39,7 @@ permissions:
 jobs:
   scan-pr:
     name: Scan (new vulnerabilities only)
-    uses: "google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml@a345acffa64b0eaede81a3d9aae6141214d9c8fc"
+    uses: "google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml@a2b667c3c1f146327c5e3ec33cc24173895ae77e"
 
   scan-scheduled:
     name: Scan (full, weekly)
